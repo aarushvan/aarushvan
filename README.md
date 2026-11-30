@@ -28,9 +28,9 @@ Building local-first, zero-dependency developer tools in Go, C++20, and Node.js,
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aarushvan&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=aarushvan&show_icons=true&theme=default&hide_border=true" />
-    <img alt="Aarush's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=aarushvan&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="150" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aarushvan&show_icons=true&hide_rank=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=aarushvan&show_icons=true&hide_rank=true&theme=default&hide_border=true" />
+    <img alt="Aarush's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=aarushvan&show_icons=true&hide_rank=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="150" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aarushvan&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
