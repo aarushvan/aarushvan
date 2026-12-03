@@ -2,28 +2,28 @@
 
 First-year CS undergrad building local-first, zero-dependency developer tools in Go, C++20, and Node.js, alongside zero-dependency Lean 4 formal proofs in combinatorics and number theory.
 
-[LinkedIn](https://www.linkedin.com/in/aarushvnk/) · [Live Workbench](https://aarushvan.github.io/drawplate/workbench.html) · [Email](mailto:aarush.mitmpl2026@learner.manipal.edu)
+[LinkedIn](https://www.linkedin.com/in/aarushvnk/) · [Tracecut Profiler](https://aarushvan.github.io/tracecut/app.html) · [Live Workbench](https://aarushvan.github.io/drawplate/workbench.html) · [Email](mailto:aarush.mitmpl2026@learner.manipal.edu)
 
 ## Featured Projects
 
 | Project | Stack | Highlights | Live / CI |
 | :--- | :--- | :--- | :--- |
-| [math-conjectures](https://github.com/aarushvan/math-conjectures) | Lean 4, Python, C/C++ | **8 standalone Lean 4.36.0 proofs** (zero `sorry`, zero Mathlib), shuffle anti-squares, Berlow stack sorting, and Stanley MO #475478 infinite families | [![Verify](https://github.com/aarushvan/math-conjectures/actions/workflows/verify.yml/badge.svg)](https://github.com/aarushvan/math-conjectures/actions/workflows/verify.yml) |
-| [cleave](https://github.com/aarushvan/cleave) | Go | Structural AST move-aware diff & three-way merge engine (36× faster declaration ordering, zero external deps) | [![CI](https://github.com/aarushvan/cleave/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/cleave/actions/workflows/ci.yml) |
-| [cadastre](https://github.com/aarushvan/cadastre) | Go, MCP | Offline code indexer with hybrid search, path filters, call-graph tracing, and stdio MCP server (10k-symbol benchmarked) | [![CI](https://github.com/aarushvan/cadastre/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/cadastre/actions/workflows/ci.yml) |
-| [tapeline](https://github.com/aarushvan/tapeline) | Go | Single-binary HTTP record/replay proxy with streaming capture, deterministic YAML cassettes, schema drift diff, and waterfall UI | [![CI](https://github.com/aarushvan/tapeline/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/tapeline/actions/workflows/ci.yml) |
-| [slewbox](https://github.com/aarushvan/slewbox) | C++20, AudioWorklet | 48 kHz WAV synthesizer CLI & zero-build browser synth with 1-LSB native/Web AudioWorklet PCM parity across 4 engines | [Synth](https://aarushvan.github.io/slewbox/) |
-| [subpass](https://github.com/aarushvan/subpass) | Node, WebGL2, GLSL/WGSL | Local shader studio, SSE hot-reload dev server, and 3-pass FBO profiler | [Studio](https://aarushvan.github.io/subpass/) |
-| [drawplate](https://github.com/aarushvan/drawplate) | Node ESM, WebGL2, C++20 | Five offline developer tools in one browser workbench and zero-dependency Node CLI | [Workbench](https://aarushvan.github.io/drawplate/workbench.html) |
+| [tracecut](https://github.com/aarushvan/tracecut) | Node ESM, Canvas, SVG | Local-first differential flamegraph profiler (folded stacks, V8 `.cpuprofile`, Chrome Trace JSON) + zero-upload studio & CI budget CLI | [Overview](https://aarushvan.github.io/tracecut/) · [Studio](https://aarushvan.github.io/tracecut/app.html) · [![CI](https://github.com/aarushvan/tracecut/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/tracecut/actions/workflows/ci.yml) |
+| [math-conjectures](https://github.com/aarushvan/math-conjectures) | Lean 4, Python, C/C++ | **11 standalone Lean 4.36.0 modules across 8 tracks** (zero `sorry`, zero Mathlib), Stanley MO #475478 width $\le 3$ & width-4 slices, and Phan MO #507835 $n=5$ counterexample | [![Verify](https://github.com/aarushvan/math-conjectures/actions/workflows/verify.yml/badge.svg)](https://github.com/aarushvan/math-conjectures/actions/workflows/verify.yml) |
+| [cleave](https://github.com/aarushvan/cleave) | Go | Structural AST move-aware diff & three-way merge CLI with token hashing and Jaccard/LCS matching (zero external deps) | [![CI](https://github.com/aarushvan/cleave/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aarushvan/cleave/actions/workflows/ci.yml) |
+| [cadastre](https://github.com/aarushvan/cadastre) | Go, MCP | Offline source indexer with lexical/hybrid search, call-graph tracing, and stdio MCP server (stdlib Go) | [![CI](https://github.com/aarushvan/cadastre/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aarushvan/cadastre/actions/workflows/ci.yml) |
+| [tapeline](https://github.com/aarushvan/tapeline) | Go | Single-binary HTTP record/replay proxy with streaming capture, deterministic YAML cassettes, and schema drift diff | [![CI](https://github.com/aarushvan/tapeline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aarushvan/tapeline/actions/workflows/ci.yml) |
+| [slewbox](https://github.com/aarushvan/slewbox) | C++20, AudioWorklet | 48 kHz WAV synthesizer CLI & zero-build Web AudioWorklet synth across 4 engines (saw, granular, fm, sub) | [Synth](https://aarushvan.github.io/slewbox/) · [![CI](https://github.com/aarushvan/slewbox/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aarushvan/slewbox/actions/workflows/ci.yml) |
+| [subpass](https://github.com/aarushvan/subpass) | Node, WebGL2, GLSL/WGSL | Local shader studio, SSE hot-reload dev server, static GLSL/WGSL analyzer, and 3-pass FBO profiler | [Studio](https://aarushvan.github.io/subpass/) · [![CI](https://github.com/aarushvan/subpass/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/subpass/actions/workflows/ci.yml) |
+| [drawplate](https://github.com/aarushvan/drawplate) | Node ESM, WebGL2, C++20 | Five offline developer tools unified in one browser workbench and zero-dependency Node CLI | [Workbench](https://aarushvan.github.io/drawplate/workbench.html) · [![CI](https://github.com/aarushvan/drawplate/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/drawplate/actions/workflows/ci.yml) |
 
 ## Open Source
 
 - **CNCF / Systems (Open PRs):**
-  - [fluent/fluent-bit#12883](https://github.com/fluent/fluent-bit/pull/12883), [#12884](https://github.com/fluent/fluent-bit/pull/12884), [#12886](https://github.com/fluent/fluent-bit/pull/12886), [#12891](https://github.com/fluent/fluent-bit/pull/12891) — C core fixes for JSON IEEE 754 double round-tripping, TLS write timeout bounding, HTTP/2 idle timeout logging, and filesystem-backed `in_emitter` buffering
+  - [fluent/fluent-bit#12883](https://github.com/fluent/fluent-bit/pull/12883), [#12884](https://github.com/fluent/fluent-bit/pull/12884), [#12886](https://github.com/fluent/fluent-bit/pull/12886), [#12891](https://github.com/fluent/fluent-bit/pull/12891), [#12898](https://github.com/fluent/fluent-bit/pull/12898) — C core fixes for JSON double round-tripping, TLS write timeout bounding, HTTP/2 idle timeout logging, filesystem-backed `in_emitter` buffering, and multiline output processor locking
   - [WasmEdge/WasmEdge#5699](https://github.com/WasmEdge/WasmEdge/pull/5699) — C++17 WASI socket option output buffer validation
 - **Merged:**
   - [open-goat/pequalnp-proofs#24847](https://github.com/open-goat/pequalnp-proofs/pull/24847) — Lean 4 proof contribution (`L-meta-8468`)
-  - [boykopovar/AnyPS5#19341](https://github.com/boykopovar/AnyPS5/pull/19341), [#18810](https://github.com/boykopovar/AnyPS5/pull/18810) — C++ FreeType provider build and TLS loader fixes
 
 ## Stack
 
