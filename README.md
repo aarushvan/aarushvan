@@ -21,9 +21,10 @@ First-year CS undergrad building local-first, zero-dependency developer tools in
 ## Open Source
 
 - **CNCF / Systems (Open PRs):**
-  - [fluent/fluent-bit#12883](https://github.com/fluent/fluent-bit/pull/12883), [#12884](https://github.com/fluent/fluent-bit/pull/12884), [#12886](https://github.com/fluent/fluent-bit/pull/12886), [#12891](https://github.com/fluent/fluent-bit/pull/12891), [#12898](https://github.com/fluent/fluent-bit/pull/12898), [#12907](https://github.com/fluent/fluent-bit/pull/12907) — C core fixes for JSON double round-tripping, TLS write timeout bounding, HTTP/2 idle timeout logging, filesystem-backed `in_emitter` buffering, multiline output processor locking, and rejected-chunk `up` slot release
+  - [fluent/fluent-bit#12883](https://github.com/fluent/fluent-bit/pull/12883), [#12886](https://github.com/fluent/fluent-bit/pull/12886), [#12891](https://github.com/fluent/fluent-bit/pull/12891), [#12898](https://github.com/fluent/fluent-bit/pull/12898), [#12907](https://github.com/fluent/fluent-bit/pull/12907) — C core fixes for JSON double round-tripping, HTTP/2 idle timeout logging, filesystem-backed `in_emitter` buffering, multiline output processor locking, and rejected-chunk `up` slot release
   - [WasmEdge/WasmEdge#5699](https://github.com/WasmEdge/WasmEdge/pull/5699) — C++17 WASI socket option output buffer validation
 - **Merged:**
+  - [fluent/fluent-bit#12884](https://github.com/fluent/fluent-bit/pull/12884) — C core fix for TLS write timeout bounding
   - [open-goat/pequalnp-proofs#24847](https://github.com/open-goat/pequalnp-proofs/pull/24847) — Lean 4 proof contribution (`L-meta-8468`)
 
 ## Stack
