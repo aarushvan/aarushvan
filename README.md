@@ -18,18 +18,18 @@ First-year CS undergrad. I build systems and developer tools in Go, C++20 and No
 
 Merged pull requests:
 
+- **[apache/arrow-go](https://github.com/apache/arrow-go)**
+  - [#1821](https://github.com/apache/arrow-go/pull/1821): fixed approximate comparison of float16 arrays, which treated two identical infinities as different because `Inf - Inf` is `NaN`
 - **[prometheus/client_python](https://github.com/prometheus/client_python)**
-  - [#1285](https://github.com/prometheus/client_python/pull/1285): stopped each metric registration from copying the whole registry, so creating 10,000 counters went from 1,547 ms to 18 ms
+  - [#1285](https://github.com/prometheus/client_python/pull/1285): stopped each metric registration from copying the whole registry, cutting the time to create 10,000 counters from 1,547 ms to 18 ms
   - [#1291](https://github.com/prometheus/client_python/pull/1291): kept counter and info suffixes intact when OpenMetrics names are escaped
   - [#1292](https://github.com/prometheus/client_python/pull/1292): cleared the old exemplar when a counter is reset
-- **[open-telemetry/opentelemetry-go-compile-instrumentation](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation)**
-  - [#2042](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/2042): made recovered panics in instrumentation hooks print a stack trace
 - **[fluent/fluent-bit](https://github.com/fluent/fluent-bit)**
   - [#12884](https://github.com/fluent/fluent-bit/pull/12884): made stalled TLS writes time out instead of retrying forever
-- **[boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)**
-  - [11 merged PRs](https://github.com/boykopovar/AnyPS5/pulls?q=is%3Apr+author%3Aaarushvan+is%3Amerged): C++ fixes for bounds checks, resource leaks and error handling
-- **[open-goat/pequalnp-proofs](https://github.com/open-goat/pequalnp-proofs)**
-  - [#24847](https://github.com/open-goat/pequalnp-proofs/pull/24847): Lean 4 proof of `L-meta-8468`
+- **[open-telemetry/opentelemetry-go-compile-instrumentation](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation)**
+  - [#2042](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/2042): made recovered panics in instrumentation hooks print a stack trace
+
+Also merged: [11 C++ fixes in AnyPS5](https://github.com/boykopovar/AnyPS5/pulls?q=is%3Apr+author%3Aaarushvan+is%3Amerged) for bounds checks, resource leaks and error handling, and [a Lean 4 proof](https://github.com/open-goat/pequalnp-proofs/pull/24847) in pequalnp-proofs.
 
 ## Technical Notes
 
