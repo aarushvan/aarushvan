@@ -31,6 +31,11 @@ Merged pull requests:
 - **[open-goat/pequalnp-proofs](https://github.com/open-goat/pequalnp-proofs)**
   - [#24847](https://github.com/open-goat/pequalnp-proofs/pull/24847): Lean 4 proof of `L-meta-8468`
 
+## Technical Notes
+
+- [How tracecut compares two profiles](notes/tracecut-engine.md): parsing three formats, merging stacks and diffing them in a Web Worker
+- [How packline finds the smallest struct](notes/packline-layout.md): layout rules per language and the exact dynamic program
+
 ## Stack
 
 `Go` · `C / C++20` · `Lean 4` · `JavaScript / Node.js` · `Python` · `WebGL2 / GLSL` · `Web AudioWorklet` · `SQLite` · `MCP`
