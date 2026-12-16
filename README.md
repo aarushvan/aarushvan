@@ -23,6 +23,7 @@ Merged pull requests:
   - [#1822](https://github.com/apache/arrow-go/pull/1822): added decimal32 and decimal64 column support to the CSV reader and writer
   - [#1824](https://github.com/apache/arrow-go/pull/1824): fixed integer to decimal scalar casts that ignored the scale, turning 5 into 0.05, and made them follow the same rules as array casts
   - [#1832](https://github.com/apache/arrow-go/pull/1832): fixed `is_in` returning wrong matches for sliced decimal and fixed size binary arrays
+  - [#1834](https://github.com/apache/arrow-go/pull/1834): added JSON decoding for bool8 and timestamp_with_offset builders
   - [#1835](https://github.com/apache/arrow-go/pull/1835): made formatting decimal32 and decimal64 values as text about 14 times faster
   - [#1836](https://github.com/apache/arrow-go/pull/1836): preserved the `KeysSorted` flag when writing and reading Parquet maps with a stored Arrow schema
   - [#1840](https://github.com/apache/arrow-go/pull/1840): sped up `array.Diff` by comparing float, decimal, interval and view values directly
