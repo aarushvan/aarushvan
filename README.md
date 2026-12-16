@@ -20,6 +20,7 @@ Merged pull requests:
 
 - **[apache/arrow-go](https://github.com/apache/arrow-go)**
   - [#1821](https://github.com/apache/arrow-go/pull/1821): fixed approximate comparison of float16 arrays, which treated two identical infinities as different because `Inf - Inf` is `NaN`
+  - [#1824](https://github.com/apache/arrow-go/pull/1824): fixed integer to decimal scalar casts that ignored the scale, turning 5 into 0.05, and made them follow the same rules as array casts
 - **[prometheus/client_python](https://github.com/prometheus/client_python)**
   - [#1285](https://github.com/prometheus/client_python/pull/1285): stopped each metric registration from copying the whole registry, cutting the time to create 10,000 counters from 1,547 ms to 18 ms
   - [#1291](https://github.com/prometheus/client_python/pull/1291): kept counter and info suffixes intact when OpenMetrics names are escaped
