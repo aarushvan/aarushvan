@@ -22,6 +22,7 @@ Merged pull requests:
   - [#1821](https://github.com/apache/arrow-go/pull/1821): fixed approximate comparison of float16 arrays, which treated two identical infinities as different because `Inf - Inf` is `NaN`
   - [#1822](https://github.com/apache/arrow-go/pull/1822): added decimal32 and decimal64 column support to the CSV reader and writer
   - [#1824](https://github.com/apache/arrow-go/pull/1824): fixed integer to decimal scalar casts that ignored the scale, turning 5 into 0.05, and made them follow the same rules as array casts
+  - [#1832](https://github.com/apache/arrow-go/pull/1832): fixed `is_in` returning wrong matches for sliced decimal and fixed size binary arrays
 - **[prometheus/client_python](https://github.com/prometheus/client_python)**
   - [#1285](https://github.com/prometheus/client_python/pull/1285): stopped each metric registration from copying the whole registry, cutting the time to create 10,000 counters from 1,547 ms to 18 ms
   - [#1291](https://github.com/prometheus/client_python/pull/1291): kept counter and info suffixes intact when OpenMetrics names are escaped
