@@ -30,6 +30,7 @@ Merged pull requests:
   - [#1836](https://github.com/apache/arrow-go/pull/1836): preserved the `KeysSorted` flag when writing and reading Parquet maps with a stored Arrow schema
   - [#1840](https://github.com/apache/arrow-go/pull/1840): sped up `array.Diff` by comparing float, decimal, interval and view values directly
   - [#1844](https://github.com/apache/arrow-go/pull/1844): fixed `is_in` for boolean arrays by reading individual bits from the bitmap
+  - [#1845](https://github.com/apache/arrow-go/pull/1845): sped up JSON encoding for integer and float arrays by writing values directly to the output buffer
 - **[prometheus/client_python](https://github.com/prometheus/client_python)**
   - [#1285](https://github.com/prometheus/client_python/pull/1285): stopped each metric registration from copying the whole registry, cutting the time to create 10,000 counters from 1,547 ms to 18 ms
   - [#1291](https://github.com/prometheus/client_python/pull/1291): kept counter and info suffixes intact when OpenMetrics names are escaped
