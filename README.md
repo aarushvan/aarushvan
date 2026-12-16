@@ -22,11 +22,14 @@ Merged pull requests:
   - [#1821](https://github.com/apache/arrow-go/pull/1821): fixed approximate comparison of float16 arrays, which treated two identical infinities as different because `Inf - Inf` is `NaN`
   - [#1822](https://github.com/apache/arrow-go/pull/1822): added decimal32 and decimal64 column support to the CSV reader and writer
   - [#1824](https://github.com/apache/arrow-go/pull/1824): fixed integer to decimal scalar casts that ignored the scale, turning 5 into 0.05, and made them follow the same rules as array casts
+  - [#1831](https://github.com/apache/arrow-go/pull/1831): fixed `RangeOfValuesUsed` counting values past the end of sliced lists and maps
   - [#1832](https://github.com/apache/arrow-go/pull/1832): fixed `is_in` returning wrong matches for sliced decimal and fixed size binary arrays
+  - [#1833](https://github.com/apache/arrow-go/pull/1833): reused shared data buffers when concatenating slices of string view and binary view arrays
   - [#1834](https://github.com/apache/arrow-go/pull/1834): added JSON decoding for bool8 and timestamp_with_offset builders
   - [#1835](https://github.com/apache/arrow-go/pull/1835): made formatting decimal32 and decimal64 values as text about 14 times faster
   - [#1836](https://github.com/apache/arrow-go/pull/1836): preserved the `KeysSorted` flag when writing and reading Parquet maps with a stored Arrow schema
   - [#1840](https://github.com/apache/arrow-go/pull/1840): sped up `array.Diff` by comparing float, decimal, interval and view values directly
+  - [#1844](https://github.com/apache/arrow-go/pull/1844): fixed `is_in` for boolean arrays by reading individual bits from the bitmap
 - **[prometheus/client_python](https://github.com/prometheus/client_python)**
   - [#1285](https://github.com/prometheus/client_python/pull/1285): stopped each metric registration from copying the whole registry, cutting the time to create 10,000 counters from 1,547 ms to 18 ms
   - [#1291](https://github.com/prometheus/client_python/pull/1291): kept counter and info suffixes intact when OpenMetrics names are escaped
