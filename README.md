@@ -35,6 +35,8 @@ Merged pull requests:
   - [#1285](https://github.com/prometheus/client_python/pull/1285): stopped each metric registration from copying the whole registry, cutting the time to create 10,000 counters from 1,547 ms to 18 ms
   - [#1291](https://github.com/prometheus/client_python/pull/1291): kept counter and info suffixes intact when OpenMetrics names are escaped
   - [#1292](https://github.com/prometheus/client_python/pull/1292): cleared the old exemplar when a counter is reset
+- **[prometheus/client_golang](https://github.com/prometheus/client_golang)**
+  - [#2304](https://github.com/prometheus/client_golang/pull/2304): stopped the API client from mixing rules of an earlier response into a reused result
 - **[prometheus/client_rust](https://github.com/prometheus/client_rust)**
   - [#402](https://github.com/prometheus/client_rust/pull/402): fixed metrics of unknown type in three encoders, where scrapers could read their value as 0 or reject the output
 - **[oras-project/oras-go](https://github.com/oras-project/oras-go)**
