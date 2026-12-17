@@ -16,37 +16,15 @@ First-year CS undergrad. I build systems and developer tools in Go, C++20 and No
 
 ## Open Source
 
-Merged pull requests:
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Aaarushvan%20-user%3Aaarushvan&label=merged%20pull%20requests&color=2ea44f)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aaarushvan+-user%3Aaarushvan&type=pullrequests)
 
-- **[apache/arrow-go](https://github.com/apache/arrow-go)**
-  - [#1821](https://github.com/apache/arrow-go/pull/1821): fixed approximate comparison of float16 arrays, which treated two identical infinities as different because `Inf - Inf` is `NaN`
-  - [#1822](https://github.com/apache/arrow-go/pull/1822): added decimal32 and decimal64 column support to the CSV reader and writer
-  - [#1824](https://github.com/apache/arrow-go/pull/1824): fixed integer to decimal scalar casts that ignored the scale, turning 5 into 0.05, and made them follow the same rules as array casts
-  - [#1831](https://github.com/apache/arrow-go/pull/1831): fixed `RangeOfValuesUsed` counting values past the end of sliced lists and maps
-  - [#1832](https://github.com/apache/arrow-go/pull/1832): fixed `is_in` returning wrong matches for sliced decimal and fixed size binary arrays
-  - [#1833](https://github.com/apache/arrow-go/pull/1833): reused shared data buffers when concatenating slices of string view and binary view arrays
-  - [#1834](https://github.com/apache/arrow-go/pull/1834): added JSON decoding for bool8 and timestamp_with_offset builders
-  - [#1835](https://github.com/apache/arrow-go/pull/1835): made formatting decimal32 and decimal64 values as text about 14 times faster
-  - [#1836](https://github.com/apache/arrow-go/pull/1836): preserved the `KeysSorted` flag when writing and reading Parquet maps with a stored Arrow schema
-  - [#1840](https://github.com/apache/arrow-go/pull/1840): sped up `array.Diff` by comparing float, decimal, interval and view values directly
-  - [#1844](https://github.com/apache/arrow-go/pull/1844): fixed `is_in` for boolean arrays by reading individual bits from the bitmap
-  - [#1845](https://github.com/apache/arrow-go/pull/1845): sped up JSON encoding for integer and float arrays by writing values directly to the output buffer
-- **[prometheus/client_python](https://github.com/prometheus/client_python)**
-  - [#1285](https://github.com/prometheus/client_python/pull/1285): stopped each metric registration from copying the whole registry, cutting the time to create 10,000 counters from 1,547 ms to 18 ms
-  - [#1291](https://github.com/prometheus/client_python/pull/1291): kept counter and info suffixes intact when OpenMetrics names are escaped
-  - [#1292](https://github.com/prometheus/client_python/pull/1292): cleared the old exemplar when a counter is reset
-- **[prometheus/client_golang](https://github.com/prometheus/client_golang)**
-  - [#2304](https://github.com/prometheus/client_golang/pull/2304): stopped the API client from mixing rules of an earlier response into a reused result
-- **[prometheus/client_rust](https://github.com/prometheus/client_rust)**
-  - [#402](https://github.com/prometheus/client_rust/pull/402): fixed metrics of unknown type in three encoders, where scrapers could read their value as 0 or reject the output
-- **[oras-project/oras-go](https://github.com/oras-project/oras-go)**
-  - [#1894](https://github.com/oras-project/oras-go/pull/1894): made copies tag the destination even when a `PreCopy` hook skips the root
-- **[fluent/fluent-bit](https://github.com/fluent/fluent-bit)**
-  - [#12884](https://github.com/fluent/fluent-bit/pull/12884): made stalled TLS writes time out instead of retrying forever
-- **[open-telemetry/opentelemetry-go-compile-instrumentation](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation)**
-  - [#2042](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/2042): made recovered panics in instrumentation hooks print a stack trace
+The bigger ones:
 
-Also merged: [11 C++ fixes in AnyPS5](https://github.com/boykopovar/AnyPS5/pulls?q=is%3Apr+author%3Aaarushvan+is%3Amerged) for bounds checks, resource leaks and error handling, and [a Lean 4 proof](https://github.com/open-goat/pequalnp-proofs/pull/24847) in pequalnp-proofs.
+- **[prometheus/client_python #1285](https://github.com/prometheus/client_python/pull/1285)**: creating 10,000 counters went from 1,547 ms to 18 ms
+- **[apache/arrow-go #1840](https://github.com/apache/arrow-go/pull/1840)**: `array.Diff` is about 30 times faster for floats and 45 times for string views
+- **[apache/arrow-go #1833](https://github.com/apache/arrow-go/pull/1833)**: joined string view slices no longer repeat their buffers, 135 MB down to 3 MB in one IPC test
+- **[apache/arrow-go #1832](https://github.com/apache/arrow-go/pull/1832) and [#1844](https://github.com/apache/arrow-go/pull/1844)**: fixed `is_in` silently returning wrong matches for booleans and sliced decimals
+- **[fluent/fluent-bit #12884](https://github.com/fluent/fluent-bit/pull/12884)**: stalled TLS writes time out instead of retrying forever
 
 ## Technical Notes
 
