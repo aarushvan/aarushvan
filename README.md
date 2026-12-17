@@ -22,6 +22,7 @@ The bigger ones:
 
 - **[prometheus/client_python #1285](https://github.com/prometheus/client_python/pull/1285)**: creating 10,000 counters went from 1,547 ms to 18 ms
 - **[apache/arrow-go #1840](https://github.com/apache/arrow-go/pull/1840)**: `array.Diff` is about 30 times faster for floats and 45 times for string views
+- **[apache/arrow-go #1841](https://github.com/apache/arrow-go/pull/1841)**: replaced the generated numeric builders with generics, about 4,200 fewer lines
 - **[apache/arrow-go #1833](https://github.com/apache/arrow-go/pull/1833)**: joined string view slices no longer repeat their buffers, 135 MB down to 3 MB in one IPC test
 - **[apache/arrow-go #1832](https://github.com/apache/arrow-go/pull/1832) and [#1844](https://github.com/apache/arrow-go/pull/1844)**: fixed `is_in` silently returning wrong matches for booleans and sliced decimals
 - **[fluent/fluent-bit #12884](https://github.com/fluent/fluent-bit/pull/12884)**: stalled TLS writes time out instead of retrying forever
