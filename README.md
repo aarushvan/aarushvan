@@ -2,16 +2,16 @@
 
 First-year CS undergrad. I build systems and developer tools in Go, C++20 and Node.js, and write formal proofs in Lean 4.
 
-[LinkedIn](https://www.linkedin.com/in/aarushvnk/) · [Tracecut Profiler](https://aarushvan.github.io/tracecut/app.html) · [Packline Studio](https://aarushvan.github.io/packline/app.html) · [Drawplate Workbench](https://aarushvan.github.io/drawplate/workbench.html) · [Email](mailto:aarush.mitmpl2026@learner.manipal.edu)
+[Website](https://aarush.tech) · [LinkedIn](https://www.linkedin.com/in/aarushvnk/) · [Tracecut Profiler](https://aarush.tech/tracecut/app.html) · [Packline Studio](https://aarush.tech/packline/app.html) · [Drawplate Workbench](https://aarush.tech/drawplate/workbench.html) · [Email](mailto:aarush.mitmpl2026@learner.manipal.edu)
 
 ## Featured Projects
 
 | Project | Stack | Highlights | Live / CI |
 | :--- | :--- | :--- | :--- |
-| [tracecut](https://github.com/aarushvan/tracecut) | Node ESM, Canvas, SVG | Compares two profiles as a flamegraph, entirely in your browser.<br>Handles two 100,000-sample profiles in about 0.1 s. | [Overview](https://aarushvan.github.io/tracecut/) · [Studio](https://aarushvan.github.io/tracecut/app.html) · [![CI](https://github.com/aarushvan/tracecut/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/tracecut/actions/workflows/ci.yml) |
-| [packline](https://github.com/aarushvan/packline) | Node ESM, SVG | Finds the smallest field order for C, Rust and Go structs.<br>Uses exact dynamic programming, not a sort heuristic. | [Overview](https://aarushvan.github.io/packline/) · [Studio](https://aarushvan.github.io/packline/app.html) · [![CI](https://github.com/aarushvan/packline/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/packline/actions/workflows/ci.yml) |
+| [tracecut](https://github.com/aarushvan/tracecut) | Node ESM, Canvas, SVG | Compares two profiles as a flamegraph, entirely in your browser.<br>Handles two 100,000-sample profiles in about 0.1 s. | [Overview](https://aarush.tech/tracecut/) · [Studio](https://aarush.tech/tracecut/app.html) · [![CI](https://github.com/aarushvan/tracecut/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/tracecut/actions/workflows/ci.yml) |
+| [packline](https://github.com/aarushvan/packline) | Node ESM, SVG | Finds the smallest field order for C, Rust and Go structs.<br>Uses exact dynamic programming, not a sort heuristic. | [Overview](https://aarush.tech/packline/) · [Studio](https://aarush.tech/packline/app.html) · [![CI](https://github.com/aarushvan/packline/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/packline/actions/workflows/ci.yml) |
 | [math-conjectures](https://github.com/aarushvan/math-conjectures) | Lean 4, Python, C/C++ | 15 standalone Lean 4 modules with no `sorry` and no Mathlib.<br>Includes an $n=5$ counterexample for MathOverflow #507835. | [![Verify](https://github.com/aarushvan/math-conjectures/actions/workflows/verify.yml/badge.svg)](https://github.com/aarushvan/math-conjectures/actions/workflows/verify.yml) |
-| [drawplate](https://github.com/aarushvan/drawplate) | Node ESM, WebGL2, C++20 | One browser workbench and CLI for five tools: cleave, tapeline, slewbox, subpass and cadastre. | [Workbench](https://aarushvan.github.io/drawplate/workbench.html) · [![CI](https://github.com/aarushvan/drawplate/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/drawplate/actions/workflows/ci.yml) |
+| [drawplate](https://github.com/aarushvan/drawplate) | Node ESM, WebGL2, C++20 | One browser workbench and CLI for five tools: cleave, tapeline, slewbox, subpass and cadastre. | [Workbench](https://aarush.tech/drawplate/workbench.html) · [![CI](https://github.com/aarushvan/drawplate/actions/workflows/ci.yml/badge.svg)](https://github.com/aarushvan/drawplate/actions/workflows/ci.yml) |
 | [cadastre](https://github.com/aarushvan/cadastre) | Go, MCP | Offline code search with call-graph tracing and an MCP server.<br>Standard library only. | [![CI](https://github.com/aarushvan/cadastre/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aarushvan/cadastre/actions/workflows/ci.yml) |
 
 ## Open Source
