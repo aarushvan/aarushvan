@@ -20,10 +20,11 @@ First-year CS undergrad. I build systems and developer tools in Go, C++20 and No
 
 The bigger ones:
 
+- **[apache/arrow-go #1869](https://github.com/apache/arrow-go/pull/1869) and [#1870](https://github.com/apache/arrow-go/pull/1870)**: removed about 66,000 lines of duplicate assembly for comparisons and transposes
 - **[prometheus/client_python #1285](https://github.com/prometheus/client_python/pull/1285)**: creating 10,000 counters went from 1,547 ms to 18 ms
+- **[apache/arrow-go #1892](https://github.com/apache/arrow-go/pull/1892)**: `array.Diff` on matching boolean arrays is about 665 times faster (6.56 ms to 9.86 µs)
 - **[apache/arrow-go #1840](https://github.com/apache/arrow-go/pull/1840)**: `array.Diff` is about 30 times faster for floats and 45 times for string views
-- **[apache/arrow-go #1841](https://github.com/apache/arrow-go/pull/1841)**: replaced the generated numeric builders with generics, about 4,200 fewer lines
-- **[apache/arrow-go #1833](https://github.com/apache/arrow-go/pull/1833)**: joined string view slices no longer repeat their buffers, 135 MB down to 3 MB in one IPC test
+- **[apache/arrow-go #1841](https://github.com/apache/arrow-go/pull/1841) and [#1846](https://github.com/apache/arrow-go/pull/1846)**: replaced generated numeric builders and Parquet column writers with generics, about 6,800 fewer lines
 - **[apache/arrow-go #1832](https://github.com/apache/arrow-go/pull/1832) and [#1844](https://github.com/apache/arrow-go/pull/1844)**: fixed `is_in` silently returning wrong matches for booleans and sliced decimals
 - **[fluent/fluent-bit #12884](https://github.com/fluent/fluent-bit/pull/12884)**: stalled TLS writes time out instead of retrying forever
 
