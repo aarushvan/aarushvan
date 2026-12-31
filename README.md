@@ -35,6 +35,7 @@ Merged work in Apache Arrow, Prometheus, Fluent Bit, OpenTelemetry and ORAS.
 
 ## Projects
 
+- **[Aorta](https://github.com/aarushvan/Aorta)** is a native code editor written in Blood, with no Electron or JavaScript runtime, 1-click VS Code import and a 13.4 MiB binary on Windows. [Website](https://aarush.tech/Aorta/) · [Releases](https://github.com/aarushvan/Aorta/releases/latest)
 - **[tracecut](https://github.com/aarushvan/tracecut)** compares two performance profiles as one flamegraph, entirely in the browser. [Try it](https://aarush.tech/tracecut/app.html) · [How it works](notes/tracecut-engine.md)
 - **[packline](https://github.com/aarushvan/packline)** finds the smallest field order for C, Rust and Go structs with an exact search. [Try it](https://aarush.tech/packline/app.html) · [How it works](notes/packline-layout.md)
 - **[cadastre](https://github.com/aarushvan/cadastre)** is offline code search with call-graph tracing and an MCP server, in Go with only the standard library.
